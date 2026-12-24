@@ -1,0 +1,10 @@
+=== 2026-12-23 11:32:23 | configC | len=4 | threads/server=1 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : f0a72273c3112e3721b632cb795349ea
+Password length     : 4
+Threads per server  : 1
+Search timeout      : 600 seconds
+Search space size   : 81450625
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 40725313) size=40725313
+  Server 1 (10.64.139.218:1099): Thread 1: [40725313, 81450625) size=40725312

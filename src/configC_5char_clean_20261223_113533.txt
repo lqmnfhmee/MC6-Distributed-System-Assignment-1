@@ -1,0 +1,480 @@
+=== 2026-12-23 12:11:43 | configC | len=5 | threads/server=1 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 1
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 0, 2126595529 candidates, 1999.1042s)
+  Server 1: CANCELLED (2268700223 candidates checked before stopping, 1999.2349s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 0
+Result latency       : 3987.0450 seconds
+Total execution time : 3987.1856 seconds
+Termination delay    : 0.1406 seconds
+Total candidates checked across all servers: 4395295752
+=== 2026-12-23 13:18:11 | configC | len=5 | threads/server=1 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 1
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 0, 2126595529 candidates, 2001.5985s)
+  Server 1: CANCELLED (2272496518 candidates checked before stopping, 2001.4563s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 0
+Result latency       : 4001.9245 seconds
+Total execution time : 4001.9624 seconds
+Termination delay    : 0.0380 seconds
+Total candidates checked across all servers: 4399092047
+=== 2026-12-23 14:24:53 | configC | len=5 | threads/server=1 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 1
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 0, 2126595529 candidates, 1997.3770s)
+  Server 1: CANCELLED (2267906260 candidates checked before stopping, 1997.4574s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 0
+Result latency       : 2180.4060 seconds
+Total execution time : 2180.4929 seconds
+Termination delay    : 0.0869 seconds
+Total candidates checked across all servers: 4394501789
+=== 2026-12-23 15:01:14 | configC | len=5 | threads/server=2 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 2
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 384279248 candidates, 183.2998s)
+  Server 1: CANCELLED (413161036 candidates checked before stopping, 183.2870s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 366.3909 seconds
+Total execution time : 366.4414 seconds
+Termination delay    : 0.0505 seconds
+Total candidates checked across all servers: 797440284
+=== 2026-12-23 15:07:21 | configC | len=5 | threads/server=2 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 2
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 384283343 candidates, 183.1924s)
+  Server 1: CANCELLED (413069404 candidates checked before stopping, 183.1311s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 366.2732 seconds
+Total execution time : 366.2989 seconds
+Termination delay    : 0.0257 seconds
+Total candidates checked across all servers: 797352747
+=== 2026-12-23 15:13:27 | configC | len=5 | threads/server=2 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 2
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 384277225 candidates, 182.9961s)
+  Server 1: CANCELLED (410888326 candidates checked before stopping, 182.9627s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 990.0093 seconds
+Total execution time : 990.0342 seconds
+Termination delay    : 0.0249 seconds
+Total candidates checked across all servers: 795165551
+=== 2026-12-23 15:29:58 | configC | len=5 | threads/server=3 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 3
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 2511002650 candidates, 807.0728s)
+  Server 1: CANCELLED (2673294991 candidates checked before stopping, 807.5028s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 1618.3739 seconds
+Total execution time : 1618.8127 seconds
+Termination delay    : 0.4388 seconds
+Total candidates checked across all servers: 5184297641
+=== 2026-12-23 15:56:57 | configC | len=5 | threads/server=3 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 3
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 2513083819 candidates, 811.4076s)
+  Server 1: CANCELLED (2686415858 candidates checked before stopping, 811.5917s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 1617.9096 seconds
+Total execution time : 1618.1329 seconds
+Termination delay    : 0.2233 seconds
+Total candidates checked across all servers: 5199499677
+=== 2026-12-23 16:23:55 | configC | len=5 | threads/server=3 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 3
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 2510911155 candidates, 807.2340s)
+  Server 1: CANCELLED (2676088143 candidates checked before stopping, 807.5988s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 993.8163 seconds
+Total execution time : 994.2230 seconds
+Termination delay    : 0.4067 seconds
+Total candidates checked across all servers: 5186999298
+=== 2026-12-23 16:40:30 | configC | len=5 | threads/server=4 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 4
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 768602164 candidates, 186.8455s)
+  Server 1: CANCELLED (810168586 candidates checked before stopping, 186.8437s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 373.1992 seconds
+Total execution time : 373.2191 seconds
+Termination delay    : 0.0199 seconds
+Total candidates checked across all servers: 1578770750
+=== 2026-12-23 16:46:43 | configC | len=5 | threads/server=4 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 4
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 768547117 candidates, 186.9088s)
+  Server 1: CANCELLED (809056642 candidates checked before stopping, 186.9041s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 373.4943 seconds
+Total execution time : 373.5165 seconds
+Termination delay    : 0.0222 seconds
+Total candidates checked across all servers: 1577603759
+=== 2026-12-23 16:52:57 | configC | len=5 | threads/server=4 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 4
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 768536213 candidates, 187.3631s)
+  Server 1: CANCELLED (816594346 candidates checked before stopping, 187.3778s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 775.8842 seconds
+Total execution time : 775.9096 seconds
+Termination delay    : 0.0254 seconds
+Total candidates checked across all servers: 1585130559
+=== 2026-12-23 17:05:54 | configC | len=5 | threads/server=5 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 5
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 2895217760 candidates, 590.4275s)
+  Server 1: CANCELLED (3128780503 candidates checked before stopping, 590.4413s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 1185.2100 seconds
+Total execution time : 1185.2347 seconds
+Termination delay    : 0.0247 seconds
+Total candidates checked across all servers: 6023998263
+=== 2026-12-23 17:25:39 | configC | len=5 | threads/server=5 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 5
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 2874096883 candidates, 597.9069s)
+  Server 1: CANCELLED (3177602692 candidates checked before stopping, 597.8747s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 1189.1029 seconds
+Total execution time : 1189.1324 seconds
+Termination delay    : 0.0295 seconds
+Total candidates checked across all servers: 6051699575
+=== 2026-12-23 17:45:29 | configC | len=5 | threads/server=5 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 5
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 2895344072 candidates, 593.1650s)
+  Server 1: CANCELLED (3157743312 candidates checked before stopping, 593.1713s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 798.6899 seconds
+Total execution time : 798.7468 seconds
+Termination delay    : 0.0569 seconds
+Total candidates checked across all servers: 6053087384
+=== 2026-12-23 17:58:48 | configC | len=5 | threads/server=6 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 6
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 3, 1152696939 candidates, 206.4900s)
+  Server 1: CANCELLED (1257417367 candidates checked before stopping, 206.4642s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 3
+Result latency       : 412.8007 seconds
+Total execution time : 412.9128 seconds
+Termination delay    : 0.1121 seconds
+Total candidates checked across all servers: 2410114306
+=== 2026-12-23 18:05:41 | configC | len=5 | threads/server=6 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 6
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 3, 1152490086 candidates, 206.9945s)
+  Server 1: CANCELLED (1258258960 candidates checked before stopping, 207.0146s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 3
+Result latency       : 413.2739 seconds
+Total execution time : 413.3056 seconds
+Termination delay    : 0.0316 seconds
+Total candidates checked across all servers: 2410749046
+=== 2026-12-23 18:12:35 | configC | len=5 | threads/server=6 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 6
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 3, 1153037363 candidates, 208.0629s)
+  Server 1: CANCELLED (1262797350 candidates checked before stopping, 208.0898s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 3
+Result latency       : 486.4934 seconds
+Total execution time : 486.5227 seconds
+Termination delay    : 0.0293 seconds
+Total candidates checked across all servers: 2415834713
+=== 2026-12-23 18:20:42 | configC | len=5 | threads/server=8 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 8
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 4, 1537525327 candidates, 278.5881s)
+  Server 1: CANCELLED (1670926655 candidates checked before stopping, 278.6056s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 4
+Result latency       : 557.0545 seconds
+Total execution time : 557.0976 seconds
+Termination delay    : 0.0431 seconds
+Total candidates checked across all servers: 3208451982
+=== 2026-12-23 18:30:00 | configC | len=5 | threads/server=8 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 8
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 4, 1536990896 candidates, 278.8000s)
+  Server 1: CANCELLED (1674966503 candidates checked before stopping, 278.8903s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 4
+Result latency       : 557.2197 seconds
+Total execution time : 557.3083 seconds
+Termination delay    : 0.0885 seconds
+Total candidates checked across all servers: 3211957399
+=== 2026-12-23 18:39:18 | configC | len=5 | threads/server=8 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 8
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 4, 1536599649 candidates, 279.1681s)
+  Server 1: CANCELLED (1671634899 candidates checked before stopping, 278.9380s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 4
+Result latency       : 646.8991 seconds
+Total execution time : 646.9742 seconds
+Termination delay    : 0.0751 seconds
+Total candidates checked across all servers: 3208234548
+=== 2026-12-23 18:50:05 | configC | len=5 | threads/server=10 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 10
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 5, 1921037132 candidates, 366.2154s)
+  Server 1: CANCELLED (2188102732 candidates checked before stopping, 366.1961s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 5
+Result latency       : 731.3386 seconds
+Total execution time : 731.3935 seconds
+Termination delay    : 0.0550 seconds
+Total candidates checked across all servers: 4109139864
+=== 2026-12-23 19:02:17 | configC | len=5 | threads/server=10 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 10
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 5, 1923627618 candidates, 366.7698s)
+  Server 1: CANCELLED (2189968563 candidates checked before stopping, 366.6335s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 5
+Result latency       : 732.5945 seconds
+Total execution time : 732.6240 seconds
+Termination delay    : 0.0295 seconds
+Total candidates checked across all servers: 4113596181
+=== 2026-12-23 19:14:31 | configC | len=5 | threads/server=10 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 10
+Search timeout      : disabled (no limit)
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 5, 1923244741 candidates, 366.7013s)
+  Server 1: CANCELLED (2204282671 candidates checked before stopping, 366.7742s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 5
+Result latency       : 366.7187 seconds
+Total execution time : 366.8111 seconds
+Termination delay    : 0.0924 seconds
+Total candidates checked across all servers: 4127527412

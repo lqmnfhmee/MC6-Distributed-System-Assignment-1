@@ -15,35 +15,24 @@ import java.util.concurrent.TimeoutException;
 import java.util.concurrent.atomic.AtomicInteger;
 
 /**
- * Client / coordinator for the distributed MD5 brute-force search.
+ * Client / coordinator for the distributed MD5 brute-force search (no search timeout).
  *
  * Usage:
- * java Coordinator <hash> <passwordLength> <threadsPerServer> <host1:port1>
- * [<host2:port2>]
+ *   java Coordinator <hash> <passwordLength> <threadsPerServer> <host1:port1> [<host2:port2>]
  *
  * Optional timeout configuration via JVM system properties:
- * -Dsearch.timeoutSeconds=600 Max wall time to wait for a search to complete
- * (default: 600s)
- * -Dpreflight.timeoutSeconds=5 Max time per server for registry lookup + ping
- * (default: 5s)
- * -Dcancel.timeoutSeconds=10 Max time to wait for cancellation acknowledgements
- * (default: 10s)
+ *   -Dpreflight.timeoutSeconds=5  Max time per server for registry lookup + ping (default: 5s)
+ *   -Dcancel.timeoutSeconds=10    Max time to wait for cancellation acknowledgements (default: 10s)
  *
  * Examples:
- * Config A (1 server, 1 machine, 6 threads):
- * java Coordinator a7897b68a0645cd54c92fcf496934eb9 2 6 localhost:1099
+ *   Config A (1 server, 1 machine, 6 threads):
+ *     java Coordinator a7897b68a0645cd54c92fcf496934eb9 2 6 localhost:1099
  *
- * Config B (2 servers, same machine, 5 threads each -> 10 total):
- * java Coordinator a7897b68a0645cd54c92fcf496934eb9 2 5 localhost:1099
- * localhost:1100
+ *   Config B (2 servers, same machine, 5 threads each -> 10 total):
+ *     java Coordinator a7897b68a0645cd54c92fcf496934eb9 2 5 localhost:1099 localhost:1100
  *
- * Config C (2 servers, 2 physical machines, 5 threads each):
- * java Coordinator a7897b68a0645cd54c92fcf496934eb9 2 5 192.168.1.10:1099
- * 192.168.1.11:1099
- *
- * Demonstrating bounded timeout (e.g., 5-second limit):
- * java -Dsearch.timeoutSeconds=5 Coordinator <hash> 5 2 localhost:1099
- * localhost:1100
+ *   Config C (2 servers, 2 physical machines, 5 threads each):
+ *     java Coordinator a7897b68a0645cd54c92fcf496934eb9 2 5 192.168.1.10:1099 192.168.1.11:1099
  */
 public class Coordinator {
 
@@ -54,7 +43,6 @@ public class Coordinator {
     private static final int MIN_LENGTH = 1;
     private static final int MAX_LENGTH = 6;
 
-    private static final int DEFAULT_SEARCH_TIMEOUT_SECONDS = 600;
     private static final int DEFAULT_PREFLIGHT_TIMEOUT_SECONDS = 5;
     private static final int DEFAULT_CANCEL_TIMEOUT_SECONDS = 10;
 
@@ -135,11 +123,9 @@ public class Coordinator {
             endpoints.add(endpoint);
         }
 
-        int searchTimeoutSeconds;
         int preflightTimeoutSeconds;
         int cancelTimeoutSeconds;
         try {
-            searchTimeoutSeconds = parsePositiveIntProperty("search.timeoutSeconds", DEFAULT_SEARCH_TIMEOUT_SECONDS);
             preflightTimeoutSeconds = parsePositiveIntProperty("preflight.timeoutSeconds",
                     DEFAULT_PREFLIGHT_TIMEOUT_SECONDS);
             cancelTimeoutSeconds = parsePositiveIntProperty("cancel.timeoutSeconds", DEFAULT_CANCEL_TIMEOUT_SECONDS);
@@ -148,11 +134,10 @@ public class Coordinator {
             return;
         }
 
-        // Configure bounded RMI TCP socket timeouts before any registry/stub calls.
-        configureRmiSocketTimeouts(preflightTimeoutSeconds, searchTimeoutSeconds);
+        // Configure pre-flight RMI TCP connect/handshake timeouts only (no response timeout).
+        configureRmiSocketTimeouts(preflightTimeoutSeconds);
 
-        // ---- 2. Bounded pre-flight: look up and ping every server; keep only
-        // reachable ones ----
+        // ---- 2. Bounded pre-flight: look up and ping every server; keep only reachable ones ----
         List<String> reachableAddrs = new ArrayList<>();
         List<SearchService> reachableStubs = new ArrayList<>();
 
@@ -200,7 +185,7 @@ public class Coordinator {
         System.out.println("Target hash         : " + targetHash);
         System.out.println("Password length     : " + passwordLength);
         System.out.println("Threads per server  : " + threadsPerServer);
-        System.out.println("Search timeout      : " + searchTimeoutSeconds + " seconds");
+        System.out.println("Search timeout      : disabled (no limit)");
         System.out.println("Search space size   : " + totalSpace);
         for (int i = 0; i < reachableStubs.size(); i++) {
             System.out.println("  Server " + i + " (" + reachableAddrs.get(i) + "): " + serverRanges[i]);
@@ -219,7 +204,6 @@ public class Coordinator {
         boolean[] finished = new boolean[expected];
 
         long startTime = System.nanoTime();
-        long searchDeadlineNanos = startTime + TimeUnit.SECONDS.toNanos(searchTimeoutSeconds);
 
         for (int i = 0; i < expected; i++) {
             final SearchService stub = reachableStubs.get(i);
@@ -240,62 +224,40 @@ public class Coordinator {
             });
         }
 
-        // ---- 5. Collect results with bounded waiting; cancel remaining tasks on match
-        // or timeout ----
+        // ---- 5. Collect results without a search timeout; cancel remaining tasks on match ----
         SearchResult winner = null;
         long winnerReceivedNanos = -1L;
         long cancelAckDeadlineNanos = -1L;
         List<SearchResult> allResults = new ArrayList<>();
         boolean anyError = false;
-        boolean timedOut = false;
         boolean cancelAckTimedOut = false;
 
         int received = 0;
         while (received < expected) {
-            long activeDeadlineNanos = (winner == null)
-                    ? searchDeadlineNanos
-                    : Math.min(searchDeadlineNanos, cancelAckDeadlineNanos);
-            long remainingNanos = activeDeadlineNanos - System.nanoTime();
-
             Future<SearchResult> done = null;
-            if (remainingNanos > 0) {
-                try {
-                    done = completion.poll(remainingNanos, TimeUnit.NANOSECONDS);
-                } catch (InterruptedException e) {
-                    Thread.currentThread().interrupt();
-                    anyError = true;
-                    cancelUnfinishedServers(reachableStubs, finished, -1, cancelPool, cancelTimeoutSeconds, true);
-                    cancelPendingFutures(taskFutures, finished);
-                    break;
+            try {
+                if (winner == null) {
+                    done = completion.take();
+                } else {
+                    long remainingNanos = cancelAckDeadlineNanos - System.nanoTime();
+                    if (remainingNanos > 0) {
+                        done = completion.poll(remainingNanos, TimeUnit.NANOSECONDS);
+                    }
                 }
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                anyError = true;
+                cancelUnfinishedServers(reachableStubs, finished, -1, cancelPool, cancelTimeoutSeconds, true);
+                cancelPendingFutures(taskFutures, finished);
+                break;
             }
 
             if (done == null) {
-                if (winner == null) {
-                    // Bounded wait expired before all servers completed.
-                    timedOut = true;
-                    System.err.println("  [TIMEOUT] Search exceeded " + searchTimeoutSeconds
-                            + "s limit. Cancelling remaining server task(s)...");
-                    cancelUnfinishedServers(reachableStubs, finished, -1, cancelPool, cancelTimeoutSeconds, true);
-                    cancelPendingFutures(taskFutures, finished);
-
-                    for (int i = 0; i < expected; i++) {
-                        if (!finished[i]) {
-                            SearchResult timeoutRes = new SearchResult(
-                                    i, SearchResult.Status.ERROR, null, -1, 0L, searchTimeoutSeconds,
-                                    "Timed out after " + searchTimeoutSeconds + "s");
-                            allResults.add(timeoutRes);
-                            System.out.println("  " + timeoutRes);
-                        }
-                    }
-                } else {
-                    // Password already found, but remaining server(s) did not acknowledge
-                    // cancellation in time.
-                    cancelAckTimedOut = true;
-                    System.err.println("  [WARN] Remaining server(s) did not acknowledge cancellation within "
-                            + cancelTimeoutSeconds + "s.");
-                    cancelPendingFutures(taskFutures, finished);
-                }
+                // Only reached when winner != null and remaining server(s) did not acknowledge cancel in time.
+                cancelAckTimedOut = true;
+                System.err.println("  [WARN] Remaining server(s) did not acknowledge cancellation within "
+                        + cancelTimeoutSeconds + "s.");
+                cancelPendingFutures(taskFutures, finished);
                 break;
             }
 
@@ -322,8 +284,7 @@ public class Coordinator {
                 winner = r;
                 winnerReceivedNanos = System.nanoTime();
                 cancelAckDeadlineNanos = winnerReceivedNanos + TimeUnit.SECONDS.toNanos(cancelTimeoutSeconds);
-                // Dispatch cancellation asynchronously so a hung peer cannot block result
-                // collection.
+                // Dispatch cancellation asynchronously so a hung peer cannot block result collection.
                 cancelUnfinishedServers(reachableStubs, finished, r.getServerId(), cancelPool, cancelTimeoutSeconds,
                         false);
             }
@@ -345,9 +306,6 @@ public class Coordinator {
                 System.out.println("Cancellation note    : One or more peers did not acknowledge cancellation within "
                         + cancelTimeoutSeconds + "s.");
             }
-        } else if (timedOut) {
-            System.out.println("Result               : INCOMPLETE - search timed out after " + searchTimeoutSeconds
-                    + " seconds before the full search space was covered. Password NOT confirmed absent.");
         } else if (anyError) {
             System.out.println("Result               : INCOMPLETE - one or more servers failed before the full");
             System.out.println("                        search space was covered. Password NOT confirmed absent.");
@@ -410,13 +368,11 @@ public class Coordinator {
         }
     }
 
-    private static void configureRmiSocketTimeouts(int preflightTimeoutSeconds, int searchTimeoutSeconds) {
+    private static void configureRmiSocketTimeouts(int preflightTimeoutSeconds) {
         long connectMs = Math.min((long) preflightTimeoutSeconds * 1000L, Integer.MAX_VALUE);
-        long responseMs = Math.min(((long) searchTimeoutSeconds + 5L) * 1000L, Integer.MAX_VALUE);
 
         setPropertyIfAbsent("sun.rmi.transport.connectionTimeout", String.valueOf(connectMs));
         setPropertyIfAbsent("sun.rmi.transport.tcp.handshakeTimeout", String.valueOf(connectMs));
-        setPropertyIfAbsent("sun.rmi.transport.tcp.responseTimeout", String.valueOf(responseMs));
     }
 
     private static void setPropertyIfAbsent(String key, String value) {

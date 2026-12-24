@@ -1,0 +1,444 @@
+=== 15:00:05 | configC | len=5 | threads/server=10 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 10
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0974 seconds
+Total candidates checked across all servers: 0
+=== 15:10:05 | configC | len=5 | threads/server=10 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 10
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.2598 seconds
+Total candidates checked across all servers: 0
+=== 15:20:07 | configC | len=5 | threads/server=10 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 10
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0356 seconds
+Total candidates checked across all servers: 0
+=== 15:30:07 | configC | len=5 | threads/server=8 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 8
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 4, 1536098102 candidates, 273.9880s)
+  Server 1: CANCELLED (1662100703 candidates checked before stopping, 274.1656s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 4
+Result latency       : 547.4189 seconds
+Total execution time : 547.6744 seconds
+Termination delay    : 0.2555 seconds
+Total candidates checked across all servers: 3198198805
+=== 15:39:15 | configC | len=5 | threads/server=8 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 8
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 4, 1537298810 candidates, 273.7763s)
+  Server 1: CANCELLED (1655496557 candidates checked before stopping, 273.8295s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 4
+Result latency       : 555.7732 seconds
+Total execution time : 555.8537 seconds
+Termination delay    : 0.0805 seconds
+Total candidates checked across all servers: 3192795367
+=== 15:48:32 | configC | len=5 | threads/server=8 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 8
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 4, 1537220256 candidates, 272.9945s)
+  Server 1: CANCELLED (1649390079 candidates checked before stopping, 272.7768s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 4
+Result latency       : 545.7870 seconds
+Total execution time : 545.8300 seconds
+Termination delay    : 0.0431 seconds
+Total candidates checked across all servers: 3186610335
+=== 15:57:38 | configC | len=5 | threads/server=6 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 6
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 3, 1152749625 candidates, 203.0041s)
+  Server 1: CANCELLED (1248809542 candidates checked before stopping, 202.9273s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 3
+Result latency       : 406.5724 seconds
+Total execution time : 406.6202 seconds
+Termination delay    : 0.0478 seconds
+Total candidates checked across all servers: 2401559167
+=== 16:04:25 | configC | len=5 | threads/server=6 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 6
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 3, 1152931064 candidates, 202.9079s)
+  Server 1: CANCELLED (1248570148 candidates checked before stopping, 202.9560s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 3
+Result latency       : 406.1977 seconds
+Total execution time : 406.2596 seconds
+Termination delay    : 0.0618 seconds
+Total candidates checked across all servers: 2401501212
+=== 16:11:12 | configC | len=5 | threads/server=6 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 6
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 3, 1152835792 candidates, 209.3745s)
+  Server 1: CANCELLED (1286490188 candidates checked before stopping, 209.5296s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 3
+Result latency       : 412.7830 seconds
+Total execution time : 413.0763 seconds
+Termination delay    : 0.2934 seconds
+Total candidates checked across all servers: 2439325980
+=== 16:18:06 | configC | len=5 | threads/server=5 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 5
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0258 seconds
+Total candidates checked across all servers: 0
+=== 16:28:06 | configC | len=5 | threads/server=5 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 5
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.2495 seconds
+Total candidates checked across all servers: 0
+=== 16:38:07 | configC | len=5 | threads/server=5 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 5
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.1532 seconds
+Total candidates checked across all servers: 0
+=== 16:48:07 | configC | len=5 | threads/server=4 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 4
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 768554680 candidates, 185.7330s)
+  Server 1: CANCELLED (810710748 candidates checked before stopping, 185.8338s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 372.0718 seconds
+Total execution time : 372.1833 seconds
+Termination delay    : 0.1114 seconds
+Total candidates checked across all servers: 1579265428
+=== 16:54:20 | configC | len=5 | threads/server=4 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 4
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 768544000 candidates, 185.8064s)
+  Server 1: CANCELLED (810974024 candidates checked before stopping, 186.0887s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 371.1779 seconds
+Total execution time : 371.4756 seconds
+Termination delay    : 0.2977 seconds
+Total candidates checked across all servers: 1579518024
+=== 17:00:32 | configC | len=5 | threads/server=4 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 4
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 2, 768573261 candidates, 185.8912s)
+  Server 1: CANCELLED (809456040 candidates checked before stopping, 185.6960s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 2
+Result latency       : 371.1169 seconds
+Total execution time : 371.1351 seconds
+Termination delay    : 0.0182 seconds
+Total candidates checked across all servers: 1578029301
+=== 17:06:43 | configC | len=5 | threads/server=3 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 3
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0229 seconds
+Total candidates checked across all servers: 0
+=== 17:16:44 | configC | len=5 | threads/server=3 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 3
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0155 seconds
+Total candidates checked across all servers: 0
+=== 17:26:45 | configC | len=5 | threads/server=3 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 3
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0999 seconds
+Total candidates checked across all servers: 0
+=== 17:36:45 | configC | len=5 | threads/server=2 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 2
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 384282512 candidates, 183.0009s)
+  Server 1: CANCELLED (409525277 candidates checked before stopping, 182.8734s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 365.8983 seconds
+Total execution time : 365.9282 seconds
+Termination delay    : 0.0299 seconds
+Total candidates checked across all servers: 793807789
+=== 17:42:51 | configC | len=5 | threads/server=2 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 2
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 384274230 candidates, 183.1526s)
+  Server 1: CANCELLED (410293371 candidates checked before stopping, 183.1757s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 367.1949 seconds
+Total execution time : 367.2239 seconds
+Termination delay    : 0.0289 seconds
+Total candidates checked across all servers: 794567601
+=== 17:48:59 | configC | len=5 | threads/server=2 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 2
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  Server 0: FOUND ":*Aq(" (worker thread 1, 383059774 candidates, 183.3236s)
+  Server 1: CANCELLED (410541703 candidates checked before stopping, 183.3078s)
+
+Password found       : :*Aq(
+Found by server      : 0 (10.64.140.5:1099)
+Found by thread ID   : 1
+Result latency       : 366.2321 seconds
+Total execution time : 366.2651 seconds
+Termination delay    : 0.0330 seconds
+Total candidates checked across all servers: 793601477
+=== 17:55:06 | configC | len=5 | threads/server=1 | rep=1 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 1
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0291 seconds
+Total candidates checked across all servers: 0
+=== 18:05:06 | configC | len=5 | threads/server=1 | rep=2 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 1
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0294 seconds
+Total candidates checked across all servers: 0
+=== 18:15:06 | configC | len=5 | threads/server=1 | rep=3 ===
+[OK]   10.64.140.5:1099 is up.
+[OK]   10.64.139.218:1099 is up.
+Target hash         : faf4f914b73507f05d676663c3c0cee8
+Password length     : 5
+Threads per server  : 1
+Search timeout      : 600 seconds
+Search space size   : 7737809375
+  Server 0 (10.64.140.5:1099): Thread 0: [0, 3868904688) size=3868904688
+  Server 1 (10.64.139.218:1099): Thread 1: [3868904688, 7737809375) size=3868904687
+  [TIMEOUT] Search exceeded 600s limit. Cancelling remaining server task(s)...
+  Server 0: ERROR (Timed out after 600s)
+  Server 1: ERROR (Timed out after 600s)
+
+Result               : INCOMPLETE - search timed out after 600 seconds before the full search space was covered. Password NOT confirmed absent.
+Total execution time : 600.0228 seconds
+Total candidates checked across all servers: 0
