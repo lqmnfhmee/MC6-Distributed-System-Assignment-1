@@ -1,34 +1,34 @@
-
-# MC6 - Distributed Systems Assignment 1
+# MC6 — Distributed Systems Assignment 2 (Java RMI MD5 Search)
 
 ## Project Overview
-A Java multithreaded MD5 password-searching
-application developed for TMT4703 Distributed
-Systems Assignment 1.
+A distributed, multithreaded MD5 brute-force password search system built with **Java RMI** for **TMT4703 Distributed Systems (Assignment 2)**. It extends Assignment 1 across one or two RMI search servers with static workload partitioning, distributed cancellation, timeout protection, and partial-failure handling.
 
-## Group Members
-1. Member 1 - Main Program & User Input
-2. Member 2 - Password Generation & MD5
-3. Member 3 - Search-Space Partitioning
-4. Member 4 - Thread Creation & Coordination
-5. Member 5 - Testing & Performance Evaluation
+## Group Members & Contributions
 
-## Technologies
-- Java
-- JDK
-- Visual Studio Code
-- GitHub
+| Member | Matric No | Primary Lead Role | Key Lead Contributions |
+| :--- | :---: | :--- | :--- |
+| **Muhamad Syazmi Rafizee Bin Rasid** | 84630 | Data Analyst (Metrics, Charts, Q1 & Q2) | Mean/SD, speedup, efficiency, overhead & throughput; Q1 & Q2 analysis |
+| **Nafisah Amani Shahrin Shah** | 97616 | Client, Coordinator & Fault Tolerance Lead | CLI validation, static partitioning, distributed cancellation, timeout & error handling |
+| **Muhammad Luqman Bin Fahmi Affandi** | 99959 | Architect (Diagrams, Q3) & Submission Lead | Architecture diagram, flowchart, Q3, slides, video editing & master XLSX compilation |
+| **Nazmizan Bin Jeruis** | 10080 | RMI Server & Worker Lead | Java RMI interfaces, `SearchServer` JVM (1–10 threads), local MD5 search & safe cancellation |
+| **Nurul Adriana Affendy** | 100613 | Deployment & Experiments Lead | Configs A/B/C setup, hardware/network specs, verification & failure demos |
 
-## Application Requirements
-- Command Line Interface (CLI)
-- MD5 password searching
-- 1-10 Java threads
-- Search-space partitioning
-- Thread synchronization
-- Performance evaluation
+**Shared Responsibilities (All 5 Members):** Coding & integration, running verification tests and benchmarks across Configs A–C, and presenting in the ≤15-minute video.
 
-## How to Run
-Coming soon.
+## Project Structure (`src/`)
+* `Coordinator.java` — CLI client, input validation, static partitioning, RMI coordination, timeout & cancellation handling
+* `SearchService.java` — Java RMI remote interface
+* `SearchServer.java` / `SearchServerImpl.java` — RMI search server JVM and remote object implementation (`SearchService_S0`, `SearchService_S1`)
+* `SearchTask.java`, `SearchRange.java`, `SearchResult.java`, `SearchWorker.java` — Task definitions, range slices, result reporting, and worker threads
+* `MD5Search.java` / `MD5Crack.java` — MD5 brute-force hashing logic
 
-## Development Status
-Project setup and planning.
+## Prerequisites
+* **Java JDK** (matching version across all hosts for Config C)
+* **TCP port `1099`** (and **`1100`** for Config B) open through the local firewall
+* Same LAN / reachable IP addresses between hosts for Config C
+
+## Compilation
+Navigate to the `src` folder and compile all Java source files:
+```bash
+cd src
+javac *.java
