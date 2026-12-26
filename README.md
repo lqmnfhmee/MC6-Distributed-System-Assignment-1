@@ -1,4 +1,4 @@
-# MC6 — Distributed Systems Assignment 2 (Java RMI MD5 Search)
+# MC6 - Distributed Systems Assignment 2 (Java RMI MD5 Search)
 
 ## Project Overview
 A distributed, multithreaded MD5 brute-force password search system built with **Java RMI** for **TMT4703 Distributed Systems (Assignment 2)**. It extends Assignment 1 across one or two RMI search servers with static workload partitioning, distributed cancellation, timeout protection, and partial-failure handling.
